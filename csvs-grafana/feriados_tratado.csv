@@ -1,0 +1,100 @@
+data,nome,tipo,descricao,ano,dia_semana
+2023-01-01,Ano Novo,NACIONAL,,2023,domingo
+2023-02-20,Segunda de Carnaval,FACULTATIVO,Ponto facultativo,2023,segunda
+2023-02-21,Terça de Carnaval,FACULTATIVO,Ponto facultativo,2023,terça
+2023-02-22,Quarta-feira de Cinzas,FACULTATIVO,Ponto facultativo até às 14h,2023,quarta
+2023-04-06,Quinta-feira Santa,FACULTATIVO,Ponto facultativo,2023,quinta
+2023-04-07,Sexta-Feira Santa,NACIONAL,,2023,sexta
+2023-04-09,Páscoa,COMEMORATIVA,,2023,domingo
+2023-04-21,Dia de Tiradentes,NACIONAL,,2023,sexta
+2023-05-01,Dia do Trabalho,NACIONAL,,2023,segunda
+2023-05-14,Dia das Mães,COMEMORATIVA,,2023,domingo
+2023-06-08,Corpus Christi,FACULTATIVO,Ponto facultativo,2023,quinta
+2023-06-24,Festa Junina (São João),COMEMORATIVA,,2023,sábado
+2023-08-11,Dia do Estudante,COMEMORATIVA,,2023,sexta
+2023-08-13,Dia dos Pais,COMEMORATIVA,,2023,domingo
+2023-09-07,Independência do Brasil,NACIONAL,,2023,quinta
+2023-10-12,Dia das Crianças,COMEMORATIVA,,2023,quinta
+2023-10-12,Nossa Senhora Aparecida,NACIONAL,,2023,quinta
+2023-10-15,Dia do Professor,COMEMORATIVA,,2023,domingo
+2023-10-28,Dia do Servidor Público,FACULTATIVO,Ponto facultativo,2023,sábado
+2023-11-02,Dia de Finados,NACIONAL,,2023,quinta
+2023-11-15,Proclamação da República,NACIONAL,,2023,quarta
+2023-12-14,Aniversário de Jundiaí,MUNICIPAL,,2023,quinta
+2023-12-25,Natal,NACIONAL,,2023,segunda
+2023-12-31,Véspera de Ano Novo,FACULTATIVO,Ponto facultativo após o meio-dia,2023,domingo
+2024-01-01,Ano Novo,NACIONAL,,2024,segunda
+2024-02-12,Segunda de Carnaval,FACULTATIVO,Ponto facultativo,2024,segunda
+2024-02-13,Terça de Carnaval,FACULTATIVO,Ponto facultativo,2024,terça
+2024-02-14,Quarta-feira de Cinzas,FACULTATIVO,Ponto facultativo até às 14h,2024,quarta
+2024-03-28,Quinta-feira Santa,FACULTATIVO,Ponto facultativo,2024,quinta
+2024-03-29,Sexta-Feira Santa,NACIONAL,,2024,sexta
+2024-03-31,Páscoa,COMEMORATIVA,,2024,domingo
+2024-04-21,Dia de Tiradentes,NACIONAL,,2024,domingo
+2024-05-01,Dia do Trabalho,NACIONAL,,2024,quarta
+2024-05-12,Dia das Mães,COMEMORATIVA,,2024,domingo
+2024-05-30,Corpus Christi,FACULTATIVO,Ponto facultativo,2024,quinta
+2024-06-24,Festa Junina (São João),COMEMORATIVA,,2024,segunda
+2024-08-11,Dia do Estudante,COMEMORATIVA,,2024,domingo
+2024-08-11,Dia dos Pais,COMEMORATIVA,,2024,domingo
+2024-09-07,Independência do Brasil,NACIONAL,,2024,sábado
+2024-10-12,Dia das Crianças,COMEMORATIVA,,2024,sábado
+2024-10-12,Nossa Senhora Aparecida,NACIONAL,,2024,sábado
+2024-10-15,Dia do Professor,COMEMORATIVA,,2024,terça
+2024-10-28,Dia do Servidor Público,FACULTATIVO,Ponto facultativo,2024,segunda
+2024-11-02,Dia de Finados,NACIONAL,,2024,sábado
+2024-11-15,Proclamação da República,NACIONAL,,2024,sexta
+2024-11-20,Consciência Negra,NACIONAL,,2024,quarta
+2024-12-14,Aniversário de Jundiaí,MUNICIPAL,,2024,sábado
+2024-12-25,Natal,NACIONAL,,2024,quarta
+2024-12-31,Véspera de Ano Novo,FACULTATIVO,Ponto facultativo após o meio-dia,2024,terça
+2025-01-01,Ano Novo,NACIONAL,,2025,quarta
+2025-03-03,Segunda de Carnaval,FACULTATIVO,Ponto facultativo,2025,segunda
+2025-03-04,Terça de Carnaval,FACULTATIVO,Ponto facultativo,2025,terça
+2025-03-05,Quarta-feira de Cinzas,FACULTATIVO,Ponto facultativo até às 14h,2025,quarta
+2025-04-17,Quinta-feira Santa,FACULTATIVO,Ponto facultativo,2025,quinta
+2025-04-18,Sexta-Feira Santa,NACIONAL,,2025,sexta
+2025-04-20,Páscoa,COMEMORATIVA,,2025,domingo
+2025-04-21,Dia de Tiradentes,NACIONAL,,2025,segunda
+2025-05-01,Dia do Trabalho,NACIONAL,,2025,quinta
+2025-05-11,Dia das Mães,COMEMORATIVA,,2025,domingo
+2025-06-19,Corpus Christi,FACULTATIVO,Ponto facultativo,2025,quinta
+2025-06-24,Festa Junina (São João),COMEMORATIVA,,2025,terça
+2025-08-10,Dia dos Pais,COMEMORATIVA,,2025,domingo
+2025-08-11,Dia do Estudante,COMEMORATIVA,,2025,segunda
+2025-09-07,Independência do Brasil,NACIONAL,,2025,domingo
+2025-10-12,Dia das Crianças,COMEMORATIVA,,2025,domingo
+2025-10-12,Nossa Senhora Aparecida,NACIONAL,,2025,domingo
+2025-10-15,Dia do Professor,COMEMORATIVA,,2025,quarta
+2025-10-28,Dia do Servidor Público,FACULTATIVO,Ponto facultativo,2025,terça
+2025-11-02,Dia de Finados,NACIONAL,,2025,domingo
+2025-11-15,Proclamação da República,NACIONAL,,2025,sábado
+2025-11-20,Consciência Negra,NACIONAL,,2025,quinta
+2025-12-14,Aniversário de Jundiaí,MUNICIPAL,,2025,domingo
+2025-12-25,Natal,NACIONAL,,2025,quinta
+2025-12-31,Véspera de Ano Novo,FACULTATIVO,Ponto facultativo após o meio-dia,2025,quarta
+2026-01-01,Ano Novo,NACIONAL,,2026,quinta
+2026-02-16,Segunda de Carnaval,FACULTATIVO,Ponto facultativo,2026,segunda
+2026-02-17,Terça de Carnaval,FACULTATIVO,Ponto facultativo,2026,terça
+2026-02-18,Quarta-feira de Cinzas,FACULTATIVO,Ponto facultativo até às 14h,2026,quarta
+2026-04-02,Quinta-feira Santa,FACULTATIVO,Ponto facultativo,2026,quinta
+2026-04-03,Sexta-Feira Santa,NACIONAL,,2026,sexta
+2026-04-05,Páscoa,COMEMORATIVA,,2026,domingo
+2026-04-21,Dia de Tiradentes,NACIONAL,,2026,terça
+2026-05-01,Dia do Trabalho,NACIONAL,,2026,sexta
+2026-05-10,Dia das Mães,COMEMORATIVA,,2026,domingo
+2026-06-04,Corpus Christi,FACULTATIVO,Ponto facultativo,2026,quinta
+2026-06-24,Festa Junina (São João),COMEMORATIVA,,2026,quarta
+2026-08-09,Dia dos Pais,COMEMORATIVA,,2026,domingo
+2026-08-11,Dia do Estudante,COMEMORATIVA,,2026,terça
+2026-09-07,Independência do Brasil,NACIONAL,,2026,segunda
+2026-10-12,Dia das Crianças,COMEMORATIVA,,2026,segunda
+2026-10-12,Nossa Senhora Aparecida,NACIONAL,,2026,segunda
+2026-10-15,Dia do Professor,COMEMORATIVA,,2026,quinta
+2026-10-28,Dia do Servidor Público,FACULTATIVO,Ponto facultativo,2026,quarta
+2026-11-02,Dia de Finados,NACIONAL,,2026,segunda
+2026-11-15,Proclamação da República,NACIONAL,,2026,domingo
+2026-11-20,Consciência Negra,NACIONAL,,2026,sexta
+2026-12-14,Aniversário de Jundiaí,MUNICIPAL,,2026,segunda
+2026-12-25,Natal,NACIONAL,,2026,sexta
+2026-12-31,Véspera de Ano Novo,FACULTATIVO,Ponto facultativo após o meio-dia,2026,quinta
